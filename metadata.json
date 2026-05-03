@@ -1,0 +1,6 @@
+{
+  "name": "CivicGuide",
+  "description": "CivicGuide is an interactive AI-powered election assistant designed to help voters navigate the democratic process with clarity. It provides step-by-step guidance on registration, absentee ballots, polling places, and official timelines. The app also features a civic quiz, fact-checking tools, and direct links to state voting portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

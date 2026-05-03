@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root.text-size-large {
+    font-size: 110%;
+  }
+  
+  :root.text-size-xlarge {
+    font-size: 125%;
+  }
+
+  :root.high-contrast {
+    --color-slate-50: #ffffff;
+    --color-slate-100: #000000;
+    --color-slate-200: #000000;
+    --color-slate-300: #000000;
+    --color-slate-400: #000000;
+    --color-slate-500: #000000;
+    --color-slate-600: #000000;
+    --color-slate-700: #000000;
+    --color-slate-800: #000000;
+    --color-slate-900: #000000;
+    
+    --color-blue-50: #ffffff;
+    --color-blue-600: #0000ee;
+    --color-blue-900: #000066;
+
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  :root.high-contrast * {
+    border-color: #000000 !important;
+  }
+  
+  :root.high-contrast .bg-slate-50, :root.high-contrast .bg-slate-100 {
+    background-color: #ffffff !important;
+    border: 2px solid #000000 !important;
+  }
+}
+
+@layer components {
+  .markdown-body {
+    @apply text-inherit;
+  }
+  .markdown-body p {
+    @apply mb-3 last:mb-0;
+  }
+  .markdown-body ul, .markdown-body ol {
+    @apply mb-3 ml-4;
+  }
+  .markdown-body ul {
+    @apply list-disc;
+  }
+  .markdown-body ol {
+    @apply list-decimal;
+  }
+  .markdown-body li {
+    @apply mb-1;
+  }
+  .markdown-body strong {
+    @apply font-black text-slate-900;
+  }
+  .markdown-body a {
+    @apply text-blue-600 font-bold underline hover:text-blue-800 transition-colors;
+  }
+}
